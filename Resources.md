@@ -1,1 +1,2 @@
-http://stackoverflow.com/questions/16010915/parsing-huge-logfiles-in-node-js-read-in-line-by-line
+[Read Huge Files] (http://stackoverflow.com/questions/16010915/parsing-huge-logfiles-in-node-js-read-in-line-by-line)
+[Transform Streams](http://codewinds.com/blog/2013-08-20-nodejs-transform-streams.html)
