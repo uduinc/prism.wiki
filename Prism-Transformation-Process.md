@@ -3,7 +3,7 @@ Prism will perform requests, transformations, multi-transformations, and transmi
 If any step below null, the input is considered invalid and the request a failure.
 
 A. Requests:  
-`// TODO`  
+  `// TODO`  
 B. Transformations:
  0. Load transformers
  1. Receive request, and find path in transformer index from file type A to file type b. If DNE, return null.
@@ -24,4 +24,4 @@ C. Multi-transformations:
  5. Apply post-process (i.e. zip/tar etc) if necessary
 
 D. Transmissions:  
-`// TODO`
+  `// TODO`
