@@ -2,8 +2,8 @@ Prism will perform requests, transformations, multi-transformations, and transmi
 
 If any step below null, the input is considered invalid and the request a failure.
 
-A. Requests: `// TODO`  
-B. Transformations:
+### A. Requests: `// TODO`  
+### B. Transformations:
  0. Load transformers
  1. Receive request, and find path in transformer index from file type A to file type b. If DNE, return null.
    * How to specify defaults vs specific paths?
@@ -14,12 +14,12 @@ B. Transformations:
  6. Upsert manifest with file name, type, and ISO 8601 timestamp of time created/updated
  7. Send to post-process if requested by user.
 
-C. Multi-transformations:
- 0. Same as *A0*
+### C. Multi-transformations:
+ 0. Same as *B0*
  1. [Optional] If archive, unpack archive with archive name, or specified output folder name
  2. If folder exists, init and apply the required transformation(s) to a specified list of files. Transformations can be applied via filetype, directory, or filename (priority to most specific)
  3. Copy all files not transformed to the output directory
  4. Verify manifest file contains all files in request
  5. Apply post-process (i.e. zip/tar etc) if necessary
 
-D. Transmissions: `// TODO`
+### D. Transmissions: `// TODO`
