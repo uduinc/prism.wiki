@@ -5,8 +5,10 @@ If any step below null, the input is considered invalid and the request a failur
 ### A. Requests: `// TODO`  
 ### B. Transformations:
  0. Load transformers
- 1. Receive request, and find path in transformer index from file type A to file type b. If DNE, return null.
-   * How to specify defaults vs specific paths?
+ 1. Receive request
+   a. If path exists in conversion index, use converter (Ex: `.tsv` -> `.csv`)
+   b. If path exists in transformer index, use transformers
+   c. If path DNE, return null
  2. Validate initial format; if invalid, return null.
  3. [Optional] [Future] Attempt to fix; return null if impossible.
  4. Transform via specified method, return null if error
