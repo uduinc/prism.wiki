@@ -2,7 +2,8 @@
 ```
 I. [FUTURE] If zipFiles, extract files from archive formats (zip, tar etc)  
 II. processGlobPatterns  
-  * Process each glob in the glob_patterns array, in series  
+  A. Merge the global config into each glob's config
+  B. Process each glob in the glob_patterns array, in series  
 III. processGlobPattern (perhaps run these functions in series as well)  
   A. getFilesToProcess:  
     1. Get list of files from main glob (getFileList)  
