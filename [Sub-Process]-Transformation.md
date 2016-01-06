@@ -1,17 +1,3 @@
-### Function Hierarchy:  
-processGlobPatterns  
- * processGlobPattern  
-   * getFilesToProcess  
-     * getFileList  
-   * applyPreProcessors  
-     * applyProcessor  
-   * convertFileToOutputFormats
-     * convertFileToFormat  
-       * detectInputType  
-   * applyPostProcessors  
-     * applyProcessor
-
-
 ### Process:
 ```
 I. [FUTURE] If zipFiles, extract files from archive formats (zip, tar etc)  
